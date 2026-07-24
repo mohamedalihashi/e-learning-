@@ -1,4 +1,4 @@
-# Horseed Academy
+# Hanmal Academy
 
 Horseed Academy is a TypeScript-first PERN monorepo for a single-owner e-learning platform.
 
